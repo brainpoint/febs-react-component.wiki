@@ -17,7 +17,7 @@ class app extends Component {
 ```
 
 # Gloabl style.
-***
+
 
 设置全局样式可以改变所有Button的默认样式
 
@@ -34,7 +34,7 @@ class app extends Component {
 > 全局disabled按钮的文字部分默认样式
 
 # Props.
-***
+
 
 #### disabled: PropTypes.boolean
 
@@ -48,7 +48,7 @@ class app extends Component {
 > 文字样式
 
 # Method.
-***
+
 
 #### (get/set) text : PropTypes.string/element
 
