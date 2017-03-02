@@ -45,16 +45,19 @@ class app extends Component {
 
 - param ** content ** 显示的内容. 可以为以下类型的数据:
    1.属性对象
+```js
       {
        text:       PropTypes.string,   // 显示文本.
        tintColor:  PropTypes.string,   // 文本颜色.
        style:      PropTypes.object,   // 文本样式.
       }
+```
    2.或者为react元素，如<Text></Text>
    3.或者直接为string
 
 - param ** buttonArray ** 按钮数组. 可以为如下类型的数据:
    1.属性对象
+```js
       {
        isDefault: PropTypes.boolean,            // 只能有一个按钮为默认, 点击后将自动关闭对话框.
        text:      PropTypes.string.isRequired,  // 显示文本.
@@ -62,6 +65,7 @@ class app extends Component {
        onPress:   PropTypes.func,               // 点击事件. function(alertView, index), 参数为控件及按钮的索引.
        style:     PropTypes.object,             // 文本样式.
       }
+```
    2.或者为react元素，如<Text></Text>
 
 - param **buttonContainerStyle** 按钮数组的容器样式. 默认样式为 2个按钮以下按行排列, 2个按钮以上按列排列.
@@ -83,11 +87,13 @@ class app extends Component {
 
 - param **content** 显示的内容. 可以为如下类型的数据:
    1.属性对象
+```js
       {
        text:       PropTypes.string,   // 显示文本.
        tintColor:  PropTypes.string,   // 文本颜色.
        style:      PropTypes.object,   // 文本样式.
       }
+```
    2.或者为react元素，如<Text></Text>
    3.或者直接为string
 
@@ -101,11 +107,13 @@ class app extends Component {
 
 - param **content** 显示的内容.
    1.属性对象
+```js
       {
        text:       PropTypes.string,   // 显示文本.
        tintColor:  PropTypes.string,   // 文本颜色.
        style:      PropTypes.object,   // 文本样式.
       }
+```
    2.或者为react元素，如<Text></Text>
    3.或者直接为string
 
