@@ -10,4 +10,6 @@ Welcome to the febs-react-component wiki!
 
 [TableViewCell](tableViewCell)
 
+[Navigator](navigator)
+
 [TimerMgr](timerMgr)
