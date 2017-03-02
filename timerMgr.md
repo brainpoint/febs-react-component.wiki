@@ -1,6 +1,8 @@
 # Example
 ***
 
+使用TimerMgr来管理计时器有助于解决在页面切换时原计时器还存在而造成错误的情况
+
 ```js
 'use strict';
 import React, { Component } from 'react';
