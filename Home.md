@@ -9,3 +9,5 @@ Welcome to the febs-react-component wiki!
 [Page](page)
 
 [TableViewCell](tableViewCell)
+
+[TimerMgr](timerMgr)
