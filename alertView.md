@@ -44,6 +44,7 @@ class app extends Component {
 > 显示对话框.
 
 - param ** content ** 显示的内容. 可以为以下类型的数据:
+
    1.属性对象
 ```js
       {
@@ -52,10 +53,13 @@ class app extends Component {
        style:      PropTypes.object,   // 文本样式.
       }
 ```
-   2.或者为react元素，如<Text></Text>
+
+   2.或者为react元素，如\<Text\>\</Text\>
+
    3.或者直接为string
 
 - param ** buttonArray ** 按钮数组. 可以为如下类型的数据:
+
    1.属性对象
 ```js
       {
@@ -66,7 +70,8 @@ class app extends Component {
        style:     PropTypes.object,             // 文本样式.
       }
 ```
-   2.或者为react元素，如<Text></Text>
+
+   2.或者为react元素，如\<Text\>\</Text\>
 
 - param **buttonContainerStyle** 按钮数组的容器样式. 默认样式为 2个按钮以下按行排列, 2个按钮以上按列排列.
 
@@ -86,6 +91,7 @@ class app extends Component {
 > 显示加载框.
 
 - param **content** 显示的内容. 可以为如下类型的数据:
+
    1.属性对象
 ```js
       {
@@ -94,7 +100,9 @@ class app extends Component {
        style:      PropTypes.object,   // 文本样式.
       }
 ```
-   2.或者为react元素，如<Text></Text>
+
+   2.或者为react元素，如\<Text\>\</Text\>
+
    3.或者直接为string
 
 - param **viewStyle** 警告框样式.
@@ -106,6 +114,7 @@ class app extends Component {
 > 显示提示框. 提示框将在短时间内自动关闭.
 
 - param **content** 显示的内容.
+
    1.属性对象
 ```js
       {
@@ -114,7 +123,9 @@ class app extends Component {
        style:      PropTypes.object,   // 文本样式.
       }
 ```
-   2.或者为react元素，如<Text></Text>
+
+   2.或者为react元素，如\<Text\>\</Text\>
+
    3.或者直接为string
 
 - param **timeoutHide** 多久之后自动关闭
