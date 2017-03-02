@@ -89,13 +89,15 @@ Navigator.Route: 可以包含如下的属性.
        style:      PropTypes.object,
      }
 ```
-   2.或者为react元素，如<Text></Text>
+
+   2.或者为react元素，如\<Text\>\</Text\>
 
 #### defaultBarLeftButton / defaultBarRightButton
 
 > 导航条的默认左/右按钮, 当页面不指定标题时使用默认按钮; 可以为如下类型数据:
 
   1.属性对象
+
 ```js
      {
         text:             PropTypes.string.isRequired,
@@ -108,7 +110,8 @@ Navigator.Route: 可以包含如下的属性.
         style:            PropTypes.object,
      }
 ```
-   2.或者为react元素，如<Text></Text>
+
+   2.或者为react元素，如\<Text\>\</Text\>
 
 #### defaultBarLeftButtonTextAuto : PropTypes.bool
 > 如果为true则, 左按钮text自动为上一页面的标题, 忽略defaultLeftButton.text; 但不忽略route的leftButton.text
